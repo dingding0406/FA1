@@ -1,0 +1,30 @@
+header{
+    text-align:center;
+    background-color:blue;
+    color:white;
+}
+nav{
+    float:right;
+    margin:5px;
+    padding:5px;
+    background-color: aquamarine;
+}
+#wrapper{
+    margin-left:150px;
+    margin-right:150px;
+    
+}
+main{
+    text-align:justify;
+}
+a:hover{
+    color:green;
+}
+a:visited{
+    color:red;
+}
+footer{
+    text-align:center;
+    background-color:blue;
+    color:white;
+}
